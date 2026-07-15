@@ -2,7 +2,25 @@
 
 Portfólio completo de softwares e ferramentas **OpS / Elevbit**.
 
-**GitHub:** [@elevbit-ai](https://github.com/elevbit-ai)
+**GitHub:** [@elevbit-ai](https://github.com/elevbit-ai)  
+**Websites:** [02.quest](https://02.quest) · [USAcomment.com](https://usacomment.com)  
+**Email:** [j360074@hotmail.com](mailto:j360074@hotmail.com)  
+**Telefone / WhatsApp:** [+55 85 99125-3990](https://wa.me/5585991253990)
+
+---
+
+## Contato profissional
+
+| Canal | Informação |
+|-------|------------|
+| **Nome** | Joaquim Pedro de Morais Filho |
+| **Email** | [j360074@hotmail.com](mailto:j360074@hotmail.com) |
+| **Telefone** | [+55 85 99125-3990](tel:+5585991253990) |
+| **WhatsApp** | [Abrir conversa](https://wa.me/5585991253990) |
+| **02.quest** | [https://02.quest](https://02.quest) |
+| **USAcomment** | [https://usacomment.com](https://usacomment.com) |
+| **Instagram** | [@pedrodefilho_](https://www.instagram.com/pedrodefilho_/) |
+| **GitHub** | [@elevbit-ai](https://github.com/elevbit-ai) |
 
 ---
 
@@ -54,6 +72,9 @@ Portfólio completo de softwares e ferramentas **OpS / Elevbit**.
 ## Autor
 
 **Joaquim Pedro de Morais Filho**  
-GitHub: [@elevbit-ai](https://github.com/elevbit-ai)
+Elevbit / OpS · Brasil  
+
+Email: [j360074@hotmail.com](mailto:j360074@hotmail.com) · Tel: [+55 85 99125-3990](https://wa.me/5585991253990)  
+Sites: [02.quest](https://02.quest) · [USAcomment.com](https://usacomment.com)
 
 Todos os direitos reservados, salvo indicação em contrário em cada repositório.
